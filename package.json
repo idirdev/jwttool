@@ -1,0 +1,22 @@
+{
+  "name": "@idirdev/jwttool",
+  "version": "1.0.0",
+  "description": "Encode, decode, and verify JWT tokens",
+  "main": "src/index.js",
+  "author": "idirdev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/idirdev/jwttool.git"
+  },
+  "keywords": [],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "bin": {
+    "jwttool": "bin/cli.js"
+  }
+}
